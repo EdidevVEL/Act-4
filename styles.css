@@ -1,0 +1,179 @@
+/*  Typography   */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f4f5fb;
+    color: #222;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+    color: #222;
+}
+
+/* Center  main container */
+.todo-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px 24px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/*  Input section styling  */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.input-section input[type="text"] {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* Button Styling */
+button,
+#add-task-btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #3b82f6;       
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover,
+#add-task-btn:hover {
+    background: #2563eb;          
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.35);
+}
+
+button:active,
+#add-task-btn:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+/*  Task List Styling */
+#todo-list {
+    list-style: none;
+    margin-top: 8px;
+}
+
+/* General list item look */
+#todo-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    background: #f9fafb;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+
+.todo-item {
+    
+}
+
+#todo-list li:hover {
+    background: #eef2ff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transform: translateY(-1px);
+}
+
+/* Task text wrapper */
+.todo-text {
+    flex: 1;
+    margin-right: 8px;
+}
+
+/*   Done  Pending */
+/* Pending = not complete */
+.pending {
+    color: #111827;
+    font-weight: 500;
+}
+
+/* Done = completed task */
+.done {
+    color: #6b7280;
+    text-decoration: line-through;
+    background-color: #e5e7eb;
+}
+
+
+#todo-list li.done {
+    background-color: #e5e7eb;
+    border-color: #d1d5db;
+}
+
+
+.status-badge {
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border-radius: 999px;
+}
+
+/* green for done orange for pending */
+.status-done {
+    background: #bbf7d0;
+    color: #166534;
+}
+
+.status-pending {
+    background: #fed7aa;
+    color: #9a3412;
+}
+
+/* Output Area */
+#output {
+    margin-top: 16px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #f3f4f6;
+    border: 1px dashed #d1d5db;
+    font-size: 0.9rem;
+    color: #374151;
+    min-height: 40px;     /* visible even when empty */
+    white-space: pre-wrap; /* if you log multiple lines */
+}
+
+/* Responsive Design  */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .todo-container {
+        padding: 16px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section input[type="text"],
+    #add-task-btn {
+        width: 100%;
+    }
+}
